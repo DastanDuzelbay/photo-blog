@@ -1,0 +1,13 @@
+img {
+    width: 30%;
+    margin: calc(10%/6);
+}
+
+nav {
+    border-bottom: 3px solid rgb(225, 225, 225);
+    width: 30%;
+    margin-left: calc(10%/6);
+    padding: 1.2em 0px;
+    font-family: Raleway, sans-serif;
+    font-size: 1.4em;
+}
